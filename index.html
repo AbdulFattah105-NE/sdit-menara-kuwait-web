@@ -4,17 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SDIT Menara Kuwait — Sekolah Islam Tambun Selatan, Bekasi | SPMB 2027/2028</title>
+    <title>SDIT Menara Kuwait | Sekolah Islam Tambun Selatan Bekasi &mdash; SPMB 2027/2028</title>
     <meta name="description"
         content="Portal Resmi & Link Hub SDIT Menara Kuwait Tambun Selatan, Kab. Bekasi (Yayasan Dewan Da'wah Islamiyah Indonesia). Terakreditasi A, NPSN 20271343, Kurikulum Merdeka, Al-Qur'an & Adab, 12+ Ekstrakurikuler, dan Pra-Pendaftaran SPMB 2027/2028.">
-    <link rel="icon" href="images/logo-sdit-mk.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="images/logo-sdit-mk.svg">
+    <meta name="theme-color" content="#075e49">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=Playfair+Display:ital,wght@0,600..800;1,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 
 <body>
@@ -28,34 +29,60 @@
     <header class="sticky-nav-wrap">
         <nav class="sticky-nav" aria-label="Navigasi Utama SDIT Menara Kuwait">
             <a href="#beranda" class="nav-brand">
-                <img src="images/logo-sdit-mk.svg" alt="Logo SDIT Menara Kuwait" class="nav-brand-logo">
+                <span class="nav-brand-logo-wrap">
+                    <img src="images/logo.png" alt="Logo SDIT Menara Kuwait" class="nav-brand-logo">
+                </span>
                 <div class="nav-brand-text">
-                    <span class="nav-brand-title">SDIT Menara Kuwait</span>
-                    <span class="nav-brand-sub">Tambun Selatan &bull; Bekasi</span>
+                    <span class="nav-brand-title">SDIT MENARA KUWAIT</span>
+                    <span class="nav-brand-sub">Terdepan Dalam Teladan</span>
                 </div>
             </a>
 
             <div class="nav-links" id="navLinks">
-                <a href="#link-hub" class="nav-link active">Link Hub</a>
-                <a href="#profil" class="nav-link">Profil &amp; Data</a>
-                <a href="#program" class="nav-link">Program &amp; Ekskul</a>
+                <a href="#beranda" class="nav-link active">Beranda</a>
+                <a href="#link-hub" class="nav-link">Link Hub</a>
+                <a href="#profil" class="nav-link">Profil</a>
+                <a href="#program" class="nav-link">Program</a>
+                <a href="#galeri" class="nav-link">Galeri</a>
                 <a href="#spmb" class="nav-link">SPMB 2027/2028</a>
-                <a href="#kontak" class="nav-link">Kontak &amp; Peta</a>
+                <a href="#kontak" class="nav-link">Kontak</a>
             </div>
 
             <div class="nav-actions">
-                <a href="#spmb-form-card" class="nav-cta-btn">Daftar SPMB</a>
+                <a href="#spmb-form-card" class="nav-cta-btn">Daftar Minat</a>
+                <button type="button" class="nav-mobile-toggle" id="mobileNavToggle" aria-expanded="false"
+                    aria-controls="mobileDrawer" aria-label="Buka menu navigasi">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="4" y1="6" x2="20" y2="6" />
+                        <line x1="4" y1="12" x2="20" y2="12" />
+                        <line x1="4" y1="18" x2="20" y2="18" />
+                    </svg>
+                </button>
             </div>
         </nav>
+
+        <!-- Mobile Slide-Down Drawer -->
+        <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+            <a href="#beranda" class="mobile-nav-link">Beranda</a>
+            <a href="#link-hub" class="mobile-nav-link">Link Hub Resmi</a>
+            <a href="#profil" class="mobile-nav-link">Profil &amp; Kepala Sekolah</a>
+            <a href="#program" class="mobile-nav-link">Program &amp; 12 Ekskul</a>
+            <a href="#galeri" class="mobile-nav-link">Galeri Kegiatan</a>
+            <a href="#spmb" class="mobile-nav-link">SPMB 2027/2028</a>
+            <a href="#kontak" class="mobile-nav-link">Kontak &amp; Peta</a>
+            <a href="#spmb-form-card" class="mobile-nav-cta">Mulai Pra-Pendaftaran SPMB</a>
+        </div>
     </header>
 
     <main class="hub-page" id="beranda">
-        <div class="hub-container">
-            <!-- Top Bar: Status Badge & Share Button -->
+        <div class="page-shell">
+
+            <!-- Top Status & Share Bar -->
             <div class="top-bar">
                 <div class="status-badge">
                     <span class="status-dot"></span>
-                    <span>SPMB 2027/2028 Dibuka &bull; Akreditasi A</span>
+                    <span>SPMB 2027/2028 Dibuka &bull; Akreditasi A &bull; NPSN 20271343</span>
                 </div>
 
                 <button type="button" class="share-btn" id="sharePageBtn" title="Salin tautan halaman ini">
@@ -69,589 +96,697 @@
                 </button>
             </div>
 
-            <!-- Profile Hero Header -->
-            <header class="profile-header">
-                <div class="avatar-wrapper">
-                    <img src="images/logo-sdit-mk.svg" alt="Logo SDIT Menara Kuwait Tambun Selatan Bekasi"
-                        class="avatar-img">
+            <!-- ================================================================= -->
+            <!-- CINEMATIC HERO SHOWCASE CARD                                      -->
+            <!-- ================================================================= -->
+            <section class="hero-stage" aria-label="Beranda SDIT Menara Kuwait">
+                <!-- Background Crossfading Real Campus Photos -->
+                <div class="hero-slides" aria-hidden="true">
+                    <img src="images/perpustakaan-literasi.webp"
+                        alt="Kegiatan literasi dan pendampingan belajar di perpustakaan SDIT Menara Kuwait"
+                        class="hero-slide active">
+                    <img src="images/outing-sawah.webp"
+                        alt="Kegiatan belajar dari alam di area persawahan" class="hero-slide">
+                    <img src="images/pramuka-perkemahan.webp"
+                        alt="Kegiatan Pramuka dan kepemimpinan SDIT Menara Kuwait" class="hero-slide">
                 </div>
-                <span class="campus-tag">YAYASAN DEWAN DA&rsquo;WAH ISLAMIYAH INDONESIA &bull; NPSN 20271343</span>
-                <h1 class="profile-title">SDIT Menara Kuwait</h1>
-                <p class="profile-tagline">&ldquo;Terdepan Dalam Teladan&rdquo;</p>
-                <p class="profile-desc">
-                    Sekolah Dasar Islam Terpadu di <strong>Komplek Pusdiklat Dewan Da&rsquo;wah, Tambun Selatan, Kab.
-                        Bekasi</strong>. Mengintegrasikan <strong>Al-Qur&rsquo;an &amp; Adab Islami, Akademik Bermakna,
-                        Literasi Digital, dan Kepemimpinan</strong> dalam ekosistem belajar yang hangat dan menyenangkan.
-                </p>
+                <div class="hero-stage-overlay" aria-hidden="true"></div>
 
-                <!-- Highlight Keunggulan Chips -->
-                <div class="highlights-row">
-                    <span class="highlight-chip">🏆 Terakreditasi A (Unggul)</span>
-                    <span class="highlight-chip">📖 Al-Qur&rsquo;an &amp; Adab Islami</span>
-                    <span class="highlight-chip">📚 Kurikulum Merdeka &bull; 5 Hari</span>
-                    <span class="highlight-chip">🤖 12+ Ekstrakurikuler</span>
-                    <span class="highlight-chip">🌿 Kampus Asri 2.394 m&sup2;</span>
+                <div class="hero-stage-inner">
+                    <!-- Official Circular Emblem -->
+                    <div class="avatar-wrapper">
+                        <img src="images/logo.png" alt="Logo Resmi SDIT Menara Kuwait Pusdiklat Dewan Da'wah"
+                            class="avatar-img">
+                    </div>
+
+                    <span class="campus-tag">YAYASAN DEWAN DA&rsquo;WAH ISLAMIYAH INDONESIA &bull; TAMBUN SELATAN</span>
+
+                    <h1 class="hero-headline">
+                        SDIT Menara Kuwait
+                        <span class="hero-headline-gold">Terdepan <em>Dalam Teladan.</em></span>
+                    </h1>
+
+                    <p class="profile-desc">
+                        Mendampingi anak bertumbuh melalui keteladanan, pembiasaan Islami, pembelajaran bermakna
+                        <strong>Kurikulum Merdeka</strong>, serta pengembangan literasi digital dan karakter di
+                        <strong>Komplek Pusdiklat Dewan Da&rsquo;wah, Bekasi</strong>.
+                    </p>
+
+                    <!-- Highlight Chips -->
+                    <div class="highlights-row">
+                        <span class="highlight-chip">🏆 Akreditasi A (Unggul)</span>
+                        <span class="highlight-chip">📖 Qur&rsquo;an &amp; Adab Islami</span>
+                        <span class="highlight-chip">📚 Kurikulum Merdeka (5 Hari)</span>
+                        <span class="highlight-chip">🤖 12+ Ekstrakurikuler</span>
+                        <span class="highlight-chip">🌿 Kampus Asri 2.394 m&sup2;</span>
+                    </div>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="hero-cta-row">
+                        <a href="#spmb-form-card" class="hero-btn hero-btn-gold">
+                            <span>Daftar Minat SPMB 2027/2028</span>
+                            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/6282122211260?text=Assalamu%27alaikum%20Admin%20SPMB%20SDIT%20Menara%20Kuwait%2C%20saya%20ingin%20konsultasi%20pendaftaran%20murid%20baru%20TA%202027%2F2028."
+                            target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-primary">
+                            <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12.03 2a9.97 9.97 0 0 0-8.57 15.08L2 22l5.06-1.43A9.97 9.97 0 1 0 12.03 2Zm5.82 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.36-5.15-4.56-.15-.2-1.23-1.64-1.23-3.13s.78-2.22 1.06-2.52c.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.17 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.07.99.3.15.5.22.58.35.08.13.08.73-.17 1.43Z" />
+                            </svg>
+                            <span>Konsultasi WA</span>
+                        </a>
+                        <a href="https://sditmenarakuwait.sch.id/index.html" target="_blank" rel="noopener noreferrer"
+                            class="hero-btn hero-btn-glass">
+                            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10" />
+                                <line x1="2" y1="12" x2="22" y2="12" />
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                            </svg>
+                            <span>sditmenarakuwait.sch.id</span>
+                        </a>
+                    </div>
+
+                    <!-- Hero Stats & Slide Indicator -->
+                    <div class="hero-bottom-bar">
+                        <div class="hero-quick-stats">
+                            <div class="hero-qstat">
+                                <strong>12+</strong>
+                                <span>Ekstrakurikuler</span>
+                            </div>
+                            <div class="hero-qstat">
+                                <strong>36</strong>
+                                <span>Pendidik Teladan</span>
+                            </div>
+                            <div class="hero-qstat">
+                                <strong>431</strong>
+                                <span>Siswa Aktif</span>
+                            </div>
+                            <div class="hero-qstat">
+                                <strong>4 Pilar</strong>
+                                <span>Profil Lulusan</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-slide-dots" aria-label="Pilih foto latar beranda">
+                            <button type="button" class="hero-dot active" data-slide-index="0"
+                                title="Perpustakaan Literasi">Perpustakaan</button>
+                            <button type="button" class="hero-dot" data-slide-index="1"
+                                title="Belajar dari Alam">Outdoor</button>
+                            <button type="button" class="hero-dot" data-slide-index="2"
+                                title="Pramuka & Kepemimpinan">Pramuka</button>
+                        </div>
+                    </div>
                 </div>
+            </section>
 
-                <!-- Hero CTA Action Buttons -->
-                <div class="hero-cta-row">
-                    <a href="https://wa.me/6282122211260?text=Assalamu%27alaikum%20Admin%20SPMB%20SDIT%20Menara%20Kuwait%2C%20saya%20ingin%20konsultasi%20pendaftaran%20murid%20baru%20TA%202027%2F2028."
-                        target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-primary">
-                        <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path
-                                d="M12.03 2a9.97 9.97 0 0 0-8.57 15.08L2 22l5.06-1.43A9.97 9.97 0 1 0 12.03 2Zm5.82 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.36-5.15-4.56-.15-.2-1.23-1.64-1.23-3.13s.78-2.22 1.06-2.52c.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.17 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.07.99.3.15.5.22.58.35.08.13.08.73-.17 1.43Z" />
-                        </svg>
-                        <span>Konsultasi WA SPMB</span>
-                    </a>
-                    <a href="#spmb-form-card" class="hero-btn hero-btn-gold">
-                        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                            <circle cx="9" cy="7" r="4" />
-                            <line x1="19" y1="8" x2="19" y2="14" />
-                            <line x1="22" y1="11" x2="16" y2="11" />
-                        </svg>
-                        <span>Pra-Pendaftaran &amp; Kunjungan</span>
-                    </a>
+            <!-- Trust Strip (4 Pillars) -->
+            <section class="trust-strip" aria-label="Nilai Utama SDIT Menara Kuwait">
+                <div class="trust-item">
+                    <div class="trust-icon">📖</div>
+                    <div>
+                        <strong>Qur&rsquo;an &amp; Adab</strong>
+                        <span>Pembiasaan dalam keseharian</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">💡</div>
+                    <div>
+                        <strong>Belajar Aktif</strong>
+                        <span>Eksploratif dan kontekstual</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🤝</div>
+                    <div>
+                        <strong>Mitra Orang Tua</strong>
+                        <span>Komunikasi dan kolaborasi</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🛡️</div>
+                    <div>
+                        <strong>Lingkungan Positif</strong>
+                        <span>Aman, tertib, dan ramah anak</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Frosted Glass Social Dock -->
+            <div class="dock-center-wrap">
+                <nav class="social-row" aria-label="Tautan Cepat & Media Sosial SDIT Menara Kuwait">
                     <a href="https://sditmenarakuwait.sch.id/index.html" target="_blank" rel="noopener noreferrer"
-                        class="hero-btn hero-btn-glass">
-                        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        aria-label="Website Resmi SDIT Menara Kuwait" title="Website Resmi sditmenarakuwait.sch.id"
+                        class="social-link">
+                        <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <circle cx="12" cy="12" r="10" />
                             <line x1="2" y1="12" x2="22" y2="12" />
                             <path
                                 d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
                         </svg>
-                        <span>Web sditmenarakuwait.sch.id</span>
                     </a>
+                    <a href="https://wa.me/6282122211260" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp SPMB" title="WhatsApp SPMB: 0821-2221-1260" class="social-link">
+                        <svg class="icon-social" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12.03 2a9.97 9.97 0 0 0-8.57 15.08L2 22l5.06-1.43A9.97 9.97 0 1 0 12.03 2Zm5.82 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.36-5.15-4.56-.15-.2-1.23-1.64-1.23-3.13s.78-2.22 1.06-2.52c.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.17 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.07.99.3.15.5.22.58.35.08.13.08.73-.17 1.43Z" />
+                        </svg>
+                    </a>
+                    <a href="tel:+622188344757" aria-label="Telepon Sekolah" title="Telepon: (021) 8834 4757"
+                        class="social-link">
+                        <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/sddewandakwah/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram SD Dewan Da'wah" title="Instagram @sddewandakwah" class="social-link">
+                        <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect width="18" height="18" x="3" y="3" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/search/top/?q=Sdit%20Menara%20Kuwait%20Pusdiklat%20Dewan%20Dakwah"
+                        target="_blank" rel="noopener noreferrer" aria-label="Facebook SDIT Menara Kuwait"
+                        title="Facebook: Sdit Menara Kuwait Pusdiklat Dewan Dakwah" class="social-link">
+                        <svg class="icon-social" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94Z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:sditmenarakuwait@yahoo.com" aria-label="Email SDIT Menara Kuwait"
+                        title="Email: sditmenarakuwait@yahoo.com" class="social-link">
+                        <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect width="20" height="16" x="2" y="4" rx="2" />
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                    </a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=SDIT+Menara+Kuwait+Komplek+Pusdiklat+Dewan+Da%27wah+Setiamekar+Tambun+Selatan+Bekasi"
+                        target="_blank" rel="noopener noreferrer" aria-label="Lokasi Google Maps"
+                        title="Lokasi Komplek Pusdiklat Dewan Da'wah Tambun Selatan" class="social-link">
+                        <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                    </a>
+                    <a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20271343" target="_blank"
+                        rel="noopener noreferrer" aria-label="Data Kemendikdasmen NPSN 20271343"
+                        title="Data Referensi Kemendikdasmen NPSN 20271343" class="social-link">
+                        <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            <polyline points="9 12 11 14 15 10" />
+                        </svg>
+                    </a>
+                </nav>
+
+                <!-- View Mode Switcher Bar -->
+                <div class="view-mode-bar" role="tablist" aria-label="Mode Tampilan Halaman">
+                    <button type="button" class="view-mode-btn active" data-view-mode="all">✨ Semua Tampilan (Lengkap)</button>
+                    <button type="button" class="view-mode-btn" data-view-mode="hub">🔗 Fokus Link Hub</button>
+                    <button type="button" class="view-mode-btn" data-view-mode="portal">🏫 Fokus Profil &amp; SPMB</button>
                 </div>
-            </header>
-
-            <!-- Frosted Glass Social Dock -->
-            <nav class="social-row" aria-label="Tautan Cepat & Media Sosial SDIT Menara Kuwait">
-                <a href="https://sditmenarakuwait.sch.id/index.html" target="_blank" rel="noopener noreferrer"
-                    aria-label="Website Resmi SDIT Menara Kuwait" title="Website Resmi sditmenarakuwait.sch.id"
-                    class="social-link">
-                    <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
-                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <circle cx="12" cy="12" r="10" />
-                        <line x1="2" y1="12" x2="22" y2="12" />
-                        <path
-                            d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                    </svg>
-                </a>
-                <a href="https://wa.me/6282122211260" target="_blank" rel="noopener noreferrer"
-                    aria-label="WhatsApp SPMB" title="WhatsApp SPMB: 0821-2221-1260" class="social-link">
-                    <svg class="icon-social" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path
-                            d="M12.03 2a9.97 9.97 0 0 0-8.57 15.08L2 22l5.06-1.43A9.97 9.97 0 1 0 12.03 2Zm5.82 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.36-5.15-4.56-.15-.2-1.23-1.64-1.23-3.13s.78-2.22 1.06-2.52c.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.17 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.07.99.3.15.5.22.58.35.08.13.08.73-.17 1.43Z" />
-                    </svg>
-                </a>
-                <a href="tel:+622188344757" aria-label="Telepon Sekolah" title="Telepon: (021) 88344757"
-                    class="social-link">
-                    <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
-                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path
-                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                    </svg>
-                </a>
-                <a href="https://www.instagram.com/sddewandakwah/" target="_blank" rel="noopener noreferrer"
-                    aria-label="Instagram SD Dewan Da'wah" title="Instagram @sddewandakwah" class="social-link">
-                    <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
-                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <rect width="18" height="18" x="3" y="3" rx="5" />
-                        <circle cx="12" cy="12" r="4" />
-                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                    </svg>
-                </a>
-                <a href="https://www.facebook.com/search/top/?q=Sdit%20Menara%20Kuwait%20Pusdiklat%20Dewan%20Dakwah"
-                    target="_blank" rel="noopener noreferrer" aria-label="Facebook SDIT Menara Kuwait"
-                    title="Facebook: Sdit Menara Kuwait Pusdiklat Dewan Dakwah" class="social-link">
-                    <svg class="icon-social" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path
-                            d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94Z" />
-                    </svg>
-                </a>
-                <a href="mailto:sditmenarakuwait@yahoo.com" aria-label="Email SDIT Menara Kuwait"
-                    title="Email: sditmenarakuwait@yahoo.com" class="social-link">
-                    <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
-                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <rect width="20" height="16" x="2" y="4" rx="2" />
-                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                    </svg>
-                </a>
-                <a href="https://www.google.com/maps/search/?api=1&query=SDIT+Menara+Kuwait+Komplek+Pusdiklat+Dewan+Da%27wah+Setiamekar+Tambun+Selatan+Bekasi"
-                    target="_blank" rel="noopener noreferrer" aria-label="Lokasi Google Maps"
-                    title="Lokasi Komplek Pusdiklat Dewan Da'wah Tambun Selatan" class="social-link">
-                    <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
-                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                        <circle cx="12" cy="10" r="3" />
-                    </svg>
-                </a>
-                <a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20271343" target="_blank"
-                    rel="noopener noreferrer" aria-label="Data Kemendikdasmen NPSN 20271343"
-                    title="Data Referensi Kemendikdasmen NPSN 20271343" class="social-link">
-                    <svg class="icon-social" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
-                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                        <polyline points="9 12 11 14 15 10" />
-                    </svg>
-                </a>
-            </nav>
-
-            <!-- View Mode Filter Bar -->
-            <div class="view-mode-bar" role="tablist" aria-label="Mode Tampilan Halaman">
-                <button type="button" class="view-mode-btn active" data-view-mode="all">✨ Semua Tampilan (Lengkap)</button>
-                <button type="button" class="view-mode-btn" data-view-mode="hub">🔗 Fokus Link Hub</button>
-                <button type="button" class="view-mode-btn" data-view-mode="portal">🏫 Fokus Profil &amp; SPMB</button>
             </div>
 
             <!-- ================================================================= -->
-            <!-- PART 1: OFFICIAL LINK HUB STACK                                   -->
+            <!-- PART 1: OFFICIAL LINK HUB STACK (Centered 760px)                  -->
             <!-- ================================================================= -->
-            <section class="links-stack" id="link-hub" data-section-group="hub">
-                <!-- Section 1: Kontak Utama WhatsApp, Telepon & Email -->
-                <h2 class="section-heading">Layanan Konsultasi SPMB &amp; Kontak Resmi</h2>
+            <section class="links-stack-wrap" id="link-hub" data-section-group="hub">
+                <div class="links-stack">
+                    <!-- Section 1: Kontak Utama WhatsApp, Telepon & Email -->
+                    <h2 class="section-heading">Layanan Konsultasi SPMB &amp; Kontak Resmi</h2>
 
-                <!-- Primary WhatsApp Button (Glossy Gold-Emerald Highlight) -->
-                <div class="link-item">
-                    <a href="https://wa.me/6282122211260?text=Assalamu%27alaikum%20Admin%20SPMB%20SDIT%20Menara%20Kuwait%2C%20saya%20ingin%20konsultasi%20pendaftaran%20murid%20baru%20TA%202027%2F2028."
-                        target="_blank" rel="noopener noreferrer" class="link-pill link-pill-wa-featured">
-                        <span class="glossy-shine" aria-hidden="true"></span>
-                        <div class="link-thumb">
-                            <img src="images/thumb-wa.png" alt="WhatsApp" class="thumb-img">
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">WhatsApp Resmi SPMB SDIT Menara Kuwait</span>
-                            <span class="link-sublabel">Klik Chat Langsung &bull; 0821-2221-1260 (Konsultasi &amp;
-                                Kunjungan)</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn" data-copy-url="https://wa.me/6282122211260"
-                        title="Salin link WhatsApp 0821-2221-1260" aria-label="Salin link WhatsApp"></button>
-                </div>
-
-                <!-- Telepon Sekolah -->
-                <div class="link-item">
-                    <a href="tel:+622188344757" class="link-pill">
-                        <div class="link-thumb">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path
-                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                            </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Telepon Kantor SDIT Menara Kuwait</span>
-                            <span class="link-sublabel">(021) 88344757 &bull; Layanan Informasi Jam Kerja Sekolah</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn" data-copy-url="021-88344757"
-                        title="Salin nomor telepon 021-88344757" aria-label="Salin nomor telepon"></button>
-                </div>
-
-                <!-- Email Support Pill -->
-                <div class="link-item">
-                    <a href="mailto:sditmenarakuwait@yahoo.com" class="link-pill link-pill-glossy">
-                        <span class="glossy-shine" aria-hidden="true"></span>
-                        <div class="link-thumb link-thumb-email">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <rect width="20" height="16" x="2" y="4" rx="2" />
-                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                            </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Kirim Email Resmi ke SDIT Menara Kuwait</span>
-                            <span class="link-sublabel link-sublabel-light">Alamat email:
-                                sditmenarakuwait@yahoo.com</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn copy-btn-glossy" data-copy-url="sditmenarakuwait@yahoo.com"
-                        title="Salin alamat email sditmenarakuwait@yahoo.com" aria-label="Salin alamat email"></button>
-                </div>
-
-                <!-- Section 2: Website Resmi, Halaman Navigasi & SPMB -->
-                <h2 class="section-heading">Website Resmi sditmenarakuwait.sch.id &amp; SPMB 2027/2028</h2>
-
-                <!-- Featured Poster SPMB Card -->
-                <div class="featured-card-wrap">
-                    <a href="https://sditmenarakuwait.sch.id/index.html" target="_blank" rel="noopener noreferrer"
-                        class="featured-card">
-                        <div class="featured-media">
-                            <img src="images/poster-spmb-mk.svg"
-                                alt="Poster Informasi SPMB 2027/2028 SDIT Menara Kuwait Tambun Selatan"
-                                class="featured-img">
-                            <div class="featured-overlay">
-                                <span class="featured-badge">📄 INFO &amp; BROSUR SPMB 2027/2028</span>
-                                <p class="featured-title">SDIT Menara Kuwait Tambun Selatan &mdash; Terakreditasi A
-                                    (NPSN 20271343)</p>
+                    <!-- Primary WhatsApp Button -->
+                    <div class="link-item">
+                        <a href="https://wa.me/6282122211260?text=Assalamu%27alaikum%20Admin%20SPMB%20SDIT%20Menara%20Kuwait%2C%20saya%20ingin%20konsultasi%20pendaftaran%20murid%20baru%20TA%202027%2F2028."
+                            target="_blank" rel="noopener noreferrer" class="link-pill link-pill-wa-featured">
+                            <span class="glossy-shine" aria-hidden="true"></span>
+                            <div class="link-thumb">
+                                <img src="images/thumb-wa.png" alt="WhatsApp" class="thumb-img">
                             </div>
-                        </div>
-                    </a>
-                    <button type="button" class="zoom-brochure-btn" id="openBrochureModalBtn">
-                        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="11" cy="11" r="8" />
-                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
-                            <line x1="11" y1="8" x2="11" y2="14" />
-                            <line x1="8" y1="11" x2="14" y2="11" />
-                        </svg>
-                        <span>Perbesar Poster SPMB</span>
-                    </button>
-                </div>
+                            <div class="link-text-group">
+                                <span class="link-label">WhatsApp Resmi SPMB SDIT Menara Kuwait</span>
+                                <span class="link-sublabel">Klik Chat Langsung &bull; 0821-2221-1260 (Konsultasi &amp;
+                                    Kunjungan Sekolah)</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn" data-copy-url="https://wa.me/6282122211260"
+                            title="Salin link WhatsApp 0821-2221-1260" aria-label="Salin link WhatsApp"></button>
+                    </div>
 
-                <!-- Beranda Website Resmi -->
-                <div class="link-item">
-                    <a href="https://sditmenarakuwait.sch.id/index.html" target="_blank" rel="noopener noreferrer"
-                        class="link-pill">
-                        <div class="link-thumb">
-                            <img src="images/logo-sdit-mk.svg" alt="Logo SDIT Menara Kuwait" class="thumb-img">
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Website Resmi SDIT Menara Kuwait (Beranda)</span>
-                            <span class="link-sublabel">sditmenarakuwait.sch.id/index.html &bull; Portal Utama
-                                Sekolah</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn" data-copy-url="https://sditmenarakuwait.sch.id/index.html"
-                        title="Salin URL Website Resmi" aria-label="Salin URL Website Resmi"></button>
-                </div>
+                    <!-- Telepon Sekolah -->
+                    <div class="link-item">
+                        <a href="tel:+622188344757" class="link-pill">
+                            <div class="link-thumb">
+                                <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">Telepon Kantor SDIT Menara Kuwait</span>
+                                <span class="link-sublabel">(021) 8834 4757 &bull; Layanan Informasi Jam Kerja
+                                    Sekolah</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn" data-copy-url="021-88344757"
+                            title="Salin nomor telepon 021-88344757" aria-label="Salin nomor telepon"></button>
+                    </div>
 
-                <!-- Halaman SPMB 2027/2028 -->
-                <div class="link-item">
-                    <a href="https://sditmenarakuwait.sch.id/spmb.html" target="_blank" rel="noopener noreferrer"
-                        class="link-pill">
-                        <div class="link-thumb">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                                <circle cx="9" cy="7" r="4" />
-                                <line x1="19" y1="8" x2="19" y2="14" />
-                                <line x1="22" y1="11" x2="16" y2="11" />
+                    <!-- Email Support Glossy Pill -->
+                    <div class="link-item">
+                        <a href="mailto:sditmenarakuwait@yahoo.com" class="link-pill link-pill-glossy">
+                            <span class="glossy-shine" aria-hidden="true"></span>
+                            <div class="link-thumb link-thumb-email">
+                                <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                </svg>
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">Kirim Email Resmi ke SDIT Menara Kuwait</span>
+                                <span class="link-sublabel link-sublabel-light">Alamat email:
+                                    sditmenarakuwait@yahoo.com</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn copy-btn-glossy"
+                            data-copy-url="sditmenarakuwait@yahoo.com"
+                            title="Salin alamat email sditmenarakuwait@yahoo.com" aria-label="Salin alamat email"></button>
+                    </div>
+
+                    <!-- Section 2: Website Resmi, Poster & Halaman Navigasi -->
+                    <h2 class="section-heading">Website Resmi sditmenarakuwait.sch.id &amp; Poster Sekolah</h2>
+
+                    <!-- Featured Official School Poster Card (Real WebP Artwork!) -->
+                    <div class="featured-card-wrap">
+                        <a href="https://sditmenarakuwait.sch.id/spmb.html" target="_blank" rel="noopener noreferrer"
+                            class="featured-card">
+                            <div class="featured-media">
+                                <img src="images/poster-sekolah.webp"
+                                    alt="Poster Resmi SDIT Menara Kuwait — Belajar dengan Semangat Baru"
+                                    class="featured-img">
+                                <div class="featured-overlay">
+                                    <span class="featured-badge">📄 POSTER RESMI &amp; INFO SPMB 2027/2028</span>
+                                    <p class="featured-title">SDIT Menara Kuwait &mdash; Shalih, Cerdas, Mandiri,
+                                        Berwawasan Global</p>
+                                </div>
+                            </div>
+                        </a>
+                        <button type="button" class="zoom-brochure-btn" id="openBrochureModalBtn">
+                            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="11" cy="11" r="8" />
+                                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                                <line x1="11" y1="8" x2="11" y2="14" />
+                                <line x1="8" y1="11" x2="14" y2="11" />
                             </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Portal SPMB 2027/2028 &amp; Alur Pendaftaran</span>
-                            <span class="link-sublabel">sditmenarakuwait.sch.id/spmb.html &bull; Pra-Pendaftaran &amp;
-                                FAQ</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn" data-copy-url="https://sditmenarakuwait.sch.id/spmb.html"
-                        title="Salin URL Halaman SPMB" aria-label="Salin URL Halaman SPMB"></button>
-                </div>
+                            <span>Perbesar Poster</span>
+                        </button>
+                    </div>
 
-                <!-- Halaman Profil & Tim Pendidik -->
-                <div class="link-item">
-                    <a href="https://sditmenarakuwait.sch.id/profil.html" target="_blank" rel="noopener noreferrer"
-                        class="link-pill">
-                        <div class="link-thumb">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M3 21h18" />
-                                <path d="M5 21V7l7-4 7 4v14" />
-                                <path d="M9 9h1M14 9h1M9 13h1M14 13h1M10 21v-4h4v4" />
-                            </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Profil Sekolah, Visi Misi &amp; Tim Pendidik</span>
-                            <span class="link-sublabel">sditmenarakuwait.sch.id/profil.html &bull; Dewan Da&rsquo;wah
-                                Tambun</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn" data-copy-url="https://sditmenarakuwait.sch.id/profil.html"
-                        title="Salin URL Profil" aria-label="Salin URL Profil"></button>
-                </div>
+                    <!-- Beranda Website Resmi -->
+                    <div class="link-item">
+                        <a href="https://sditmenarakuwait.sch.id/index.html" target="_blank" rel="noopener noreferrer"
+                            class="link-pill">
+                            <div class="link-thumb link-thumb-logo">
+                                <img src="images/logo.png" alt="Logo SDIT Menara Kuwait" class="thumb-img-contain">
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">Website Resmi SDIT Menara Kuwait (Beranda)</span>
+                                <span class="link-sublabel">sditmenarakuwait.sch.id/index.html &bull; Portal Utama
+                                    Sekolah</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn"
+                            data-copy-url="https://sditmenarakuwait.sch.id/index.html" title="Salin URL Website Resmi"
+                            aria-label="Salin URL Website Resmi"></button>
+                    </div>
 
-                <!-- Halaman Program & Ekstrakurikuler -->
-                <div class="link-item">
-                    <a href="https://sditmenarakuwait.sch.id/program.html" target="_blank" rel="noopener noreferrer"
-                        class="link-pill">
-                        <div class="link-thumb">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-                            </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">6 Program Unggulan &amp; 12 Pilihan Ekstrakurikuler</span>
-                            <span class="link-sublabel">sditmenarakuwait.sch.id/program.html &bull; Qur&rsquo;an,
-                                Akademik &amp; Robotic</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn" data-copy-url="https://sditmenarakuwait.sch.id/program.html"
-                        title="Salin URL Program" aria-label="Salin URL Program"></button>
-                </div>
+                    <!-- Halaman SPMB 2027/2028 -->
+                    <div class="link-item">
+                        <a href="https://sditmenarakuwait.sch.id/spmb.html" target="_blank" rel="noopener noreferrer"
+                            class="link-pill">
+                            <div class="link-thumb">
+                                <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <line x1="19" y1="8" x2="19" y2="14" />
+                                    <line x1="22" y1="11" x2="16" y2="11" />
+                                </svg>
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">Portal SPMB 2027/2028 &amp; Alur Pendaftaran</span>
+                                <span class="link-sublabel">sditmenarakuwait.sch.id/spmb.html &bull; Pra-Pendaftaran
+                                    &amp; FAQ</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn" data-copy-url="https://sditmenarakuwait.sch.id/spmb.html"
+                            title="Salin URL Halaman SPMB" aria-label="Salin URL Halaman SPMB"></button>
+                    </div>
 
-                <!-- Halaman Kegiatan & Outdoor Learning -->
-                <div class="link-item">
-                    <a href="https://sditmenarakuwait.sch.id/kegiatan.html" target="_blank" rel="noopener noreferrer"
-                        class="link-pill">
-                        <div class="link-thumb">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
-                                <circle cx="9" cy="9" r="2" />
-                                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
-                            </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Galeri Kegiatan, Pramuka &amp; Market Day</span>
-                            <span class="link-sublabel">sditmenarakuwait.sch.id/kegiatan.html &bull; Outdoor Learning
-                                &amp; Literasi</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn" data-copy-url="https://sditmenarakuwait.sch.id/kegiatan.html"
-                        title="Salin URL Kegiatan" aria-label="Salin URL Kegiatan"></button>
-                </div>
+                    <!-- Halaman Profil & Tim Pendidik -->
+                    <div class="link-item">
+                        <a href="https://sditmenarakuwait.sch.id/tim-pendidik.html" target="_blank"
+                            rel="noopener noreferrer" class="link-pill">
+                            <div class="link-thumb">
+                                <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg>
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">Profil, Pimpinan &amp; Tim Pendidik (36+ Personel)</span>
+                                <span class="link-sublabel">sditmenarakuwait.sch.id/tim-pendidik.html &bull; Struktur
+                                    &amp; Guru</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn"
+                            data-copy-url="https://sditmenarakuwait.sch.id/tim-pendidik.html"
+                            title="Salin URL Tim Pendidik" aria-label="Salin URL Tim Pendidik"></button>
+                    </div>
 
-                <!-- Halaman Kontak & Lokasi Website -->
-                <div class="link-item">
-                    <a href="https://sditmenarakuwait.sch.id/kontak.html" target="_blank" rel="noopener noreferrer"
-                        class="link-pill">
-                        <div class="link-thumb">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                                <circle cx="12" cy="10" r="3" />
-                            </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Kontak &amp; Lokasi SDIT Menara Kuwait Tambun Selatan</span>
-                            <span class="link-sublabel">sditmenarakuwait.sch.id/kontak.html &bull; Jadwal Kunjungan
-                                Sekolah</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn" data-copy-url="https://sditmenarakuwait.sch.id/kontak.html"
-                        title="Salin URL Kontak" aria-label="Salin URL Kontak"></button>
-                </div>
+                    <!-- Halaman Program & Ekstrakurikuler -->
+                    <div class="link-item">
+                        <a href="https://sditmenarakuwait.sch.id/program.html" target="_blank" rel="noopener noreferrer"
+                            class="link-pill">
+                            <div class="link-thumb">
+                                <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                                </svg>
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">6 Program Unggulan &amp; 12 Pilihan Ekstrakurikuler</span>
+                                <span class="link-sublabel">sditmenarakuwait.sch.id/program.html &bull; Qur&rsquo;an,
+                                    Akademik &amp; Robotic</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn"
+                            data-copy-url="https://sditmenarakuwait.sch.id/program.html" title="Salin URL Program"
+                            aria-label="Salin URL Program"></button>
+                    </div>
 
-                <!-- Section 3: Data Kemendikdasmen, Media Sosial & Google Maps -->
-                <h2 class="section-heading">Data Resmi Kemendikdasmen, Medsos &amp; Lokasi</h2>
+                    <!-- Halaman Kegiatan -->
+                    <div class="link-item">
+                        <a href="https://sditmenarakuwait.sch.id/kegiatan.html" target="_blank" rel="noopener noreferrer"
+                            class="link-pill">
+                            <div class="link-thumb">
+                                <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                                    <circle cx="9" cy="9" r="2" />
+                                    <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+                                </svg>
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">Galeri Kegiatan, Pramuka &amp; Outdoor Learning</span>
+                                <span class="link-sublabel">sditmenarakuwait.sch.id/kegiatan.html &bull; Market Day
+                                    &amp; Literasi</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn"
+                            data-copy-url="https://sditmenarakuwait.sch.id/kegiatan.html" title="Salin URL Kegiatan"
+                            aria-label="Salin URL Kegiatan"></button>
+                    </div>
 
-                <!-- Sekolah Kita Kemendikdasmen -->
-                <div class="link-item">
-                    <a href="https://sekolah.data.kemendikdasmen.go.id/index.php/Chome/profil/E073FB15-2CF5-E011-9788-59B87EC933E7"
-                        target="_blank" rel="noopener noreferrer" class="link-pill">
-                        <div class="link-thumb">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <circle cx="15" cy="15" r="3" />
-                                <path d="M13 17.5V22l2-1.5 2 1.5v-4.5" />
-                                <path d="M10 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-1 1.73" />
-                                <path d="M6 9h12M6 12h3M6 15h2" />
-                            </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">SD IT MENARA KUWAIT &mdash; Sekolah Kita Kemendikdasmen</span>
-                            <span class="link-sublabel">Profil Resmi, Akreditasi A, 36 Guru, 431 Siswa &amp; 18
-                                Rombel</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn"
-                        data-copy-url="https://sekolah.data.kemendikdasmen.go.id/index.php/Chome/profil/E073FB15-2CF5-E011-9788-59B87EC933E7"
-                        title="Salin URL Sekolah Kita Kemendikdasmen" aria-label="Salin URL Sekolah Kita"></button>
-                </div>
+                    <!-- Section 3: Data Kemendikdasmen, Media Sosial & Google Maps -->
+                    <h2 class="section-heading">Data Resmi Kemendikdasmen, Medsos &amp; Lokasi</h2>
 
-                <!-- Referensi Data Kemendikdasmen NPSN 20271343 -->
-                <div class="link-item">
-                    <a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20271343" target="_blank"
-                        rel="noopener noreferrer" class="link-pill">
-                        <div class="link-thumb">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                                <polyline points="9 12 11 14 15 10" />
-                            </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Referensi Data Kemendikdasmen (NPSN: 20271343)</span>
-                            <span class="link-sublabel">referensi.data.kemendikdasmen.go.id &bull; Verifikasi Satuan
-                                Pendidikan</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn"
-                        data-copy-url="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20271343"
-                        title="Salin URL Referensi Kemendikdasmen" aria-label="Salin URL Referensi"></button>
-                </div>
+                    <!-- Sekolah Kita Kemendikdasmen -->
+                    <div class="link-item">
+                        <a href="https://sekolah.data.kemendikdasmen.go.id/index.php/Chome/profil/E073FB15-2CF5-E011-9788-59B87EC933E7"
+                            target="_blank" rel="noopener noreferrer" class="link-pill">
+                            <div class="link-thumb">
+                                <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="15" cy="15" r="3" />
+                                    <path d="M13 17.5V22l2-1.5 2 1.5v-4.5" />
+                                    <path
+                                        d="M10 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-1 1.73" />
+                                    <path d="M6 9h12M6 12h3M6 15h2" />
+                                </svg>
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">SD IT MENARA KUWAIT &mdash; Sekolah Kita Kemendikdasmen</span>
+                                <span class="link-sublabel">Akreditasi A &bull; 36 Guru &bull; 431 Siswa &bull; 18
+                                    Rombel</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn"
+                            data-copy-url="https://sekolah.data.kemendikdasmen.go.id/index.php/Chome/profil/E073FB15-2CF5-E011-9788-59B87EC933E7"
+                            title="Salin URL Sekolah Kita Kemendikdasmen" aria-label="Salin URL Sekolah Kita"></button>
+                    </div>
 
-                <!-- Instagram Link Pill -->
-                <div class="link-item">
-                    <a href="https://www.instagram.com/sddewandakwah/" target="_blank" rel="noopener noreferrer"
-                        class="link-pill">
-                        <div class="link-thumb link-thumb-ig">
-                            <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <rect width="18" height="18" x="3" y="3" rx="5" />
-                                <circle cx="12" cy="12" r="4" />
-                                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none" />
-                            </svg>
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Instagram Resmi &mdash; SD Dewan Da&rsquo;wah
-                                (@sddewandakwah)</span>
-                            <span class="link-sublabel">Sdit Menara Kuwait Pusdiklat Dewan Dakwah &bull; 356+
-                                Postingan</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn" data-copy-url="https://www.instagram.com/sddewandakwah/"
-                        title="Salin URL Instagram @sddewandakwah" aria-label="Salin URL Instagram"></button>
-                </div>
+                    <!-- Referensi Data Kemendikdasmen NPSN 20271343 -->
+                    <div class="link-item">
+                        <a href="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20271343" target="_blank"
+                            rel="noopener noreferrer" class="link-pill">
+                            <div class="link-thumb">
+                                <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    <polyline points="9 12 11 14 15 10" />
+                                </svg>
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">Referensi Data Kemendikdasmen (NPSN: 20271343)</span>
+                                <span class="link-sublabel">referensi.data.kemendikdasmen.go.id &bull; Verifikasi
+                                    Resmi</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn"
+                            data-copy-url="https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20271343"
+                            title="Salin URL Referensi Kemendikdasmen" aria-label="Salin URL Referensi"></button>
+                    </div>
 
-                <!-- Lokasi Google Maps Glossy Pill -->
-                <div class="link-item">
-                    <a href="https://www.google.com/maps/search/?api=1&query=SDIT+Menara+Kuwait+Komplek+Pusdiklat+Dewan+Da%27wah+Setiamekar+Tambun+Selatan+Bekasi"
-                        target="_blank" rel="noopener noreferrer" class="link-pill link-pill-glossy">
-                        <span class="glossy-shine" aria-hidden="true"></span>
-                        <div class="link-thumb link-thumb-glossy">
-                            <img src="images/thumb-maps.png" alt="Google Maps" class="thumb-img-maps">
-                        </div>
-                        <div class="link-text-group">
-                            <span class="link-label">Lokasi Google Maps &mdash; SDIT Menara Kuwait Tambun</span>
-                            <span class="link-sublabel link-sublabel-light">Komplek Pusdiklat Dewan Da&rsquo;wah, Jl.
-                                Kp. Bulu, Setiamekar, Tambun Selatan</span>
-                        </div>
-                        <span class="link-spacer"></span>
-                    </a>
-                    <button type="button" class="copy-btn copy-btn-glossy"
-                        data-copy-url="https://www.google.com/maps/search/?api=1&query=SDIT+Menara+Kuwait+Komplek+Pusdiklat+Dewan+Da%27wah+Setiamekar+Tambun+Selatan+Bekasi"
-                        title="Salin URL Google Maps" aria-label="Salin URL Google Maps"></button>
+                    <!-- Instagram Link Pill -->
+                    <div class="link-item">
+                        <a href="https://www.instagram.com/sddewandakwah/" target="_blank" rel="noopener noreferrer"
+                            class="link-pill">
+                            <div class="link-thumb link-thumb-ig">
+                                <svg class="icon-link" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect width="18" height="18" x="3" y="3" rx="5" />
+                                    <circle cx="12" cy="12" r="4" />
+                                    <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none" />
+                                </svg>
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">Instagram Resmi &mdash; SD Dewan Da&rsquo;wah
+                                    (@sddewandakwah)</span>
+                                <span class="link-sublabel">Sdit Menara Kuwait Pusdiklat Dewan Dakwah &bull; 356+
+                                    Postingan</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn" data-copy-url="https://www.instagram.com/sddewandakwah/"
+                            title="Salin URL Instagram @sddewandakwah" aria-label="Salin URL Instagram"></button>
+                    </div>
+
+                    <!-- Lokasi Google Maps Glossy Pill -->
+                    <div class="link-item">
+                        <a href="https://www.google.com/maps/search/?api=1&query=SDIT+Menara+Kuwait+Komplek+Pusdiklat+Dewan+Da%27wah+Setiamekar+Tambun+Selatan+Bekasi"
+                            target="_blank" rel="noopener noreferrer" class="link-pill link-pill-glossy">
+                            <span class="glossy-shine" aria-hidden="true"></span>
+                            <div class="link-thumb link-thumb-glossy">
+                                <img src="images/thumb-maps.png" alt="Google Maps" class="thumb-img-maps">
+                            </div>
+                            <div class="link-text-group">
+                                <span class="link-label">Lokasi Google Maps &mdash; SDIT Menara Kuwait Tambun</span>
+                                <span class="link-sublabel link-sublabel-light">Komplek Pusdiklat Dewan Da&rsquo;wah,
+                                    Jl. Kp. Bulu, Setiamekar, Tambun Selatan</span>
+                            </div>
+                            <span class="link-spacer"></span>
+                        </a>
+                        <button type="button" class="copy-btn copy-btn-glossy"
+                            data-copy-url="https://www.google.com/maps/search/?api=1&query=SDIT+Menara+Kuwait+Komplek+Pusdiklat+Dewan+Da%27wah+Setiamekar+Tambun+Selatan+Bekasi"
+                            title="Salin URL Google Maps" aria-label="Salin URL Google Maps"></button>
+                    </div>
                 </div>
             </section>
 
             <!-- ================================================================= -->
-            <!-- PART 2: FULL INTERACTIVE SCHOOL PORTAL (PROFILES, PROGRAMS, SPMB) -->
+            <!-- PART 2: FULL EDITORIAL SCHOOL PORTAL                              -->
             <!-- ================================================================= -->
             <div class="portal-sections" data-section-group="portal">
 
-                <!-- 1. PROFIL, 4 PILAR & STATISTIK SEKOLAH -->
+                <!-- 1. TENTANG KAMI, SAMBUTAN KEPALA SEKOLAH, PIMPINAN & STATISTIK -->
                 <section class="portal-card" id="profil">
                     <div class="portal-card-header">
-                        <span class="portal-eyebrow">PROFIL &amp; IDENTITAS RESMI</span>
-                        <h2 class="portal-title">Ruang Tumbuh Iman, Ilmu, Adab &amp; Kepemimpinan</h2>
+                        <span class="portal-eyebrow">TENTANG KAMI &amp; PROFIL RESMI</span>
+                        <h2 class="portal-title">Tempat Anak Bertumbuh dengan Arah yang Jelas</h2>
                         <p class="portal-subtitle">
-                            Berada di bawah naungan <strong>Yayasan Dewan Da&rsquo;wah Islamiyah Indonesia</strong>,
-                            SDIT Menara Kuwait menghadirkan lingkungan belajar yang terstruktur, hangat, dan dekat
-                            dengan keteladanan.
+                            Berlokasi di <strong>Komplek Pusdiklat Dewan Da&rsquo;wah, Tambun Selatan</strong>, SDIT
+                            Menara Kuwait hadir sebagai mitra keluarga dalam mendampingi masa dasar pendidikan anak.
                         </p>
                     </div>
 
-                    <!-- Statistik Bento Grid (Data Kemendikdasmen) -->
-                    <div class="stats-grid" aria-label="Statistik Resmi SDIT Menara Kuwait">
-                        <div class="stat-box">
-                            <span class="stat-value">A</span>
-                            <span class="stat-label">Akreditasi Resmi</span>
-                            <span class="stat-note">Grade A (Swasta Unggul)</span>
-                        </div>
-                        <div class="stat-box">
-                            <span class="stat-value">36</span>
-                            <span class="stat-label">Pendidik &amp; Guru</span>
-                            <span class="stat-note">Berpengalaman &amp; Teladan</span>
-                        </div>
-                        <div class="stat-box">
-                            <span class="stat-value">431</span>
-                            <span class="stat-label">Peserta Didik</span>
-                            <span class="stat-note">232 Putra &bull; 199 Putri</span>
-                        </div>
-                        <div class="stat-box">
-                            <span class="stat-value">18</span>
-                            <span class="stat-label">Rombel &amp; Kelas</span>
-                            <span class="stat-note">18 Rombel &bull; 18 Ruang Kelas</span>
-                        </div>
-                        <div class="stat-box">
-                            <span class="stat-value">5 Hari</span>
-                            <span class="stat-label">Kurikulum Merdeka</span>
-                            <span class="stat-note">Senin &ndash; Jumat (Full Day)</span>
-                        </div>
-                        <div class="stat-box">
-                            <span class="stat-value">2.394 m&sup2;</span>
-                            <span class="stat-label">Lingkungan Asri</span>
-                            <span class="stat-note">Perpustakaan, Lab &amp; UKS</span>
+                    <!-- Split Showcase: Sambutan Kepala Sekolah & Identitas -->
+                    <div class="about-split">
+                        <!-- Principal Portrait & Quote Card -->
+                        <article class="principal-card">
+                            <div class="principal-top">
+                                <img src="images/kepala-sekolah-reli.webp"
+                                    alt="Reli Candra Minanto, M.M., Gr. — Kepala Sekolah SDIT Menara Kuwait"
+                                    class="principal-photo" loading="lazy">
+                                <div>
+                                    <span class="principal-badge">Kepala Sekolah</span>
+                                    <h3>Reli Candra Minanto, M.M., Gr.</h3>
+                                    <p class="principal-org">SDIT Menara Kuwait &bull; Tambun Selatan</p>
+                                </div>
+                            </div>
+                            <blockquote class="principal-quote">
+                                &ldquo;Sekolah dan orang tua adalah dua rumah yang saling menguatkan. Ketika nilai yang
+                                ditanamkan selaras, anak mendapatkan rasa aman untuk tumbuh, belajar, dan menjadi versi
+                                terbaik dirinya.&rdquo;
+                            </blockquote>
+                            <div class="leadership-mini">
+                                <h4>Pimpinan &amp; Pengelola Sekolah</h4>
+                                <ul>
+                                    <li><strong>Kepala Tata Usaha:</strong> Yuni Yonfornika, S.Pd., Gr.</li>
+                                    <li><strong>Waka. Bidang Kurikulum:</strong> Ayu Silfia Setiawati, S.Pd., Gr.</li>
+                                    <li><strong>Waka. Bidang Kesiswaan:</strong> Irma Amelia, S.Pd., Gr.</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- Right Side: Stats & 3 Key Values -->
+                        <div class="about-right">
+                            <div class="stats-grid" aria-label="Statistik Resmi SDIT Menara Kuwait">
+                                <div class="stat-box">
+                                    <span class="stat-value">A</span>
+                                    <span class="stat-label">Akreditasi</span>
+                                    <span class="stat-note">Grade A Swasta</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-value">36</span>
+                                    <span class="stat-label">Pendidik</span>
+                                    <span class="stat-note">Guru &amp; Tendik</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-value">431</span>
+                                    <span class="stat-label">Peserta Didik</span>
+                                    <span class="stat-note">232 L &bull; 199 P</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-value">18</span>
+                                    <span class="stat-label">Rombel &amp; Kelas</span>
+                                    <span class="stat-note">18 Ruang Belajar</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-value">5 Hari</span>
+                                    <span class="stat-label">Kurikulum Merdeka</span>
+                                    <span class="stat-note">Senin &ndash; Jumat</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-value">2.394 m&sup2;</span>
+                                    <span class="stat-label">Kampus Asri</span>
+                                    <span class="stat-note">Perpustakaan &amp; Lab</span>
+                                </div>
+                            </div>
+
+                            <div class="identity-grid">
+                                <div class="identity-item">
+                                    <span class="identity-key">NPSN &amp; Yayasan</span>
+                                    <span class="identity-val">20271343 &bull; Yayasan Dewan Da&rsquo;wah Islamiyah
+                                        Indonesia</span>
+                                </div>
+                                <div class="identity-item">
+                                    <span class="identity-key">Alamat Lengkap</span>
+                                    <span class="identity-val">Komplek Pusdiklat Dewan Da&rsquo;wah, Jl. Kp. Bulu, Ds.
+                                        Setia Mekar RT 03/03, Tambun Selatan, Bekasi 17510</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Tabel Identitas Singkat -->
-                    <div class="identity-grid">
-                        <div class="identity-item">
-                            <span class="identity-key">Nama Satuan Pendidikan</span>
-                            <span class="identity-val">SDIT Menara Kuwait (SD IT MENARA KUWAIT)</span>
-                        </div>
-                        <div class="identity-item">
-                            <span class="identity-key">NPSN &amp; Status</span>
-                            <span class="identity-val">20271343 &bull; Swasta &bull; Terakreditasi A</span>
-                        </div>
-                        <div class="identity-item">
-                            <span class="identity-key">Yayasan Penyelenggara</span>
-                            <span class="identity-val">Yayasan Dewan Da&rsquo;wah Islamiyah Indonesia</span>
-                        </div>
-                        <div class="identity-item">
-                            <span class="identity-key">Kepala Sekolah</span>
-                            <span class="identity-val">Reli Candra Minanto, M.M., Gr.</span>
-                        </div>
-                        <div class="identity-item">
-                            <span class="identity-key">Kurikulum &amp; Waktu Belajar</span>
-                            <span class="identity-val">Kurikulum Merdeka &bull; 5 Hari Sekolah / Minggu</span>
-                        </div>
-                        <div class="identity-item">
-                            <span class="identity-key">Alamat Lengkap</span>
-                            <span class="identity-val">Komplek Pusdiklat Dewan Da&rsquo;wah, Jl. Kp. Bulu, Ds. Setia
-                                Mekar RT 03/RW 03, Kec. Tambun Selatan, Kab. Bekasi 17510</span>
-                        </div>
-                    </div>
-
-                    <!-- 4 Pilar Profil Lulusan -->
-                    <h3 class="subsection-title">4 Pilar Profil Lulusan SDIT Menara Kuwait</h3>
-                    <div class="pillars-grid">
+                    <!-- 4 Karakter Besar Profil yang Dituju -->
+                    <h3 class="subsection-title">Empat Karakter Besar yang Dituju (Profil Lulusan)</h3>
+                    <div class="pillars-grid-4">
                         <article class="pillar-card">
                             <div class="pillar-badge">01</div>
-                            <h4>Qur&rsquo;an &amp; Adab Islami</h4>
-                            <p>Pembiasaan tahsin, tilawah, hafalan (tahfizh), doa harian, ibadah tertib, dan adab mulia
-                                kepada orang tua, guru, serta sesama.</p>
+                            <h4>Shalih</h4>
+                            <p>Mencintai Allah, ibadah yang tertib, dekat dengan Al-Qur&rsquo;an, dan menampilkan adab
+                                mulia dalam keseharian.</p>
                         </article>
                         <article class="pillar-card">
                             <div class="pillar-badge">02</div>
-                            <h4>Akademik Bermakna</h4>
-                            <p>Penguatan literasi, numerasi, sains, dan kemampuan bernalar kritis melalui diskusi,
-                                eksperimen, proyek kontekstual, dan permainan edukatif.</p>
+                            <h4>Cerdas</h4>
+                            <p>Bernalar kritis, ingin tahu tinggi, komunikatif, dan terus belajar secara aktif serta
+                                kontekstual.</p>
                         </article>
                         <article class="pillar-card">
                             <div class="pillar-badge">03</div>
-                            <h4>Literasi &amp; Teknologi</h4>
-                            <p>Kecakapan literasi baca-tulis di UPT Perpustakaan serta pemanfaatan teknologi digital,
-                                coding, dan robotika secara bijak dan beretika.</p>
+                            <h4>Mandiri</h4>
+                            <p>Disiplin, bertanggung jawab, percaya diri, dan mampu mengelola diri melalui pembiasaan
+                                positif.</p>
                         </article>
                         <article class="pillar-card">
                             <div class="pillar-badge">04</div>
-                            <h4>Leadership &amp; Pramuka</h4>
-                            <p>Melatih kemandirian, kedisiplinan, keberanian, kerja sama tim melalui kepramukaan,
-                                jelajah alam, dan kewirausahaan (<em>Market Day</em>).</p>
+                            <h4>Berwawasan Global</h4>
+                            <p>Terbuka, adaptif, melek literasi digital &amp; teknologi, serta siap berkarya dan
+                                berkontribusi bagi masyarakat.</p>
                         </article>
                     </div>
                 </section>
 
-                <!-- 2. PROGRAM UNGGULAN & 12 PILIHAN EKSTRAKURIKULER -->
+                <!-- 2. PROGRAM PENDIDIKAN UNGGULAN & 12 EKSTRAKURIKULER -->
                 <section class="portal-card" id="program">
                     <div class="portal-card-header">
-                        <span class="portal-eyebrow">KURIKULUM &amp; PENGEMBANGAN DIRI</span>
-                        <h2 class="portal-title">6 Area Program Unggulan &amp; 12 Ekstrakurikuler</h2>
+                        <span class="portal-eyebrow">PROGRAM PENDIDIKAN</span>
+                        <h2 class="portal-title">Seimbang antara Iman, Ilmu, Karakter, dan Keterampilan</h2>
                         <p class="portal-subtitle">
-                            Dirancang saling menguatkan agar keseimbangan iman, ilmu, karakter, kesehatan fisik, dan
-                            keterampilan masa depan anak tumbuh optimal.
+                            Program dirancang agar pengalaman belajar anak terasa menyenangkan melalui melihat, mencoba,
+                            berdiskusi, dan merefleksikan makna.
                         </p>
+                    </div>
+
+                    <!-- Highlight Visual Banner (Kelas Ceria + Festival Ekskul) -->
+                    <div class="program-visuals-row">
+                        <figure class="program-visual-card">
+                            <img src="images/kelas-ceria.webp" alt="Suasana pembelajaran aktif di kelas SDIT Menara Kuwait"
+                                loading="lazy">
+                            <figcaption>
+                                <strong>Pembelajaran Aktif &amp; Kontekstual</strong>
+                                <span>Diskusi, proyek tematik, eksperimen &amp; pendampingan hangat</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="program-visual-card">
+                            <img src="images/festival-ekskul.webp"
+                                alt="Festival ekstrakurikuler dan kreativitas siswa SDIT Menara Kuwait" loading="lazy">
+                            <figcaption>
+                                <strong>Festival, Market Day &amp; Proyek Karya</strong>
+                                <span>Melatih keberanian tampil, komunikasi, kreativitas &amp; kewirausahaan</span>
+                            </figcaption>
+                        </figure>
                     </div>
 
                     <!-- 6 Area Program Utama -->
@@ -660,48 +795,48 @@
                             <span class="program-icon">🕌</span>
                             <div>
                                 <h3>Al-Qur&rsquo;an &amp; Adab</h3>
-                                <p>Tahsin, tilawah, tahfizh Al-Qur&rsquo;an, doa harian, praktik ibadah, keteladanan,
-                                    dan pembiasaan adab Islami sehari-hari.</p>
+                                <p>Pembiasaan tilawah, tahsin, hafalan (tahfizh), doa harian, ibadah tertib, keteladanan,
+                                    dan adab dalam interaksi sehari-hari.</p>
                             </div>
                         </article>
                         <article class="program-item">
                             <span class="program-icon">📐</span>
                             <div>
                                 <h3>Akademik &amp; Numerasi</h3>
-                                <p>Literasi, numerasi, sains, sosial, dan bahasa dengan pendekatan aktif, diskusi,
-                                    praktik laboratorium, serta proyek kreatif.</p>
+                                <p>Penguatan literasi, numerasi, sains, sosial, dan bahasa dengan asesmen untuk
+                                    membantu anak memahami, bukan sekadar menghafal.</p>
                             </div>
                         </article>
                         <article class="program-item">
                             <span class="program-icon">💻</span>
                             <div>
-                                <h3>Literasi Digital</h3>
-                                <p>Membimbing anak memanfaatkan perangkat teknologi untuk belajar, membuat karya
-                                    animasi/robotik, dan menjaga adab digital.</p>
+                                <h3>Literasi &amp; Teknologi Digital</h3>
+                                <p>Membimbing kecakapan membaca, bernalar, berkomunikasi, serta memanfaatkan teknologi
+                                    secara sehat, kreatif, dan beretika digital.</p>
                             </div>
                         </article>
                         <article class="program-item">
                             <span class="program-icon">⚜️</span>
                             <div>
                                 <h3>Pramuka &amp; Leadership</h3>
-                                <p>Perkemahan Pramuka, latihan kepemimpinan, kemandirian, keterampilan hidup (<em>life
-                                        skills</em>), dan kepedulian lingkungan.</p>
+                                <p>Perkemahan Pramuka, kemandirian, disiplin, keterampilan hidup (<em>life skills</em>),
+                                    cinta alam, dan keberanian memimpin.</p>
                             </div>
                         </article>
                         <article class="program-item">
                             <span class="program-icon">🎨</span>
                             <div>
-                                <h3>Seni &amp; Kreativitas</h3>
-                                <p>Ruang ekspresi gagasan positif melalui karya seni visual, melukis, kriya, festival
-                                    sekolah, dan <em>Market Day</em> kewirausahaan.</p>
+                                <h3>Seni, Minat &amp; Kreativitas</h3>
+                                <p>Ruang bagi anak mengekspresikan gagasan melalui karya visual, melukis, kriya, dan
+                                    kegiatan <em>Market Day</em> kewirausahaan.</p>
                             </div>
                         </article>
                         <article class="program-item">
                             <span class="program-icon">🏹</span>
                             <div>
                                 <h3>Olahraga &amp; Kesehatan</h3>
-                                <p>Membangun kebugaran jasmani, sportivitas, koordinasi motorik, serta pendampingan
-                                    gaya hidup bersih dan sehat bersama UKS.</p>
+                                <p>Membangun kebugaran fisik, sportivitas, ketekunan, koordinasi motorik, serta gaya
+                                    hidup bersih dan sehat bersama unit UKS.</p>
                             </div>
                         </article>
                     </div>
@@ -747,7 +882,7 @@
                             <div class="ekskul-chip" data-category="sains">
                                 <span class="ekskul-emoji">🔬</span>
                                 <div>
-                                    <strong>Klub MIPA</strong>
+                                    <strong>MIPA</strong>
                                     <span>Eksplorasi Matematika &amp; Sains</span>
                                 </div>
                             </div>
@@ -811,14 +946,88 @@
                     </div>
                 </section>
 
-                <!-- 3. SPMB 2027/2028, ALUR PENDAFTARAN, FORM WA & FAQ -->
+                <!-- 3. GALERI KEGIATAN ASLI ("WARNA-WARNI SEKOLAH") -->
+                <section class="portal-card" id="galeri">
+                    <div class="portal-card-header">
+                        <span class="portal-eyebrow">WARNA-WARNI SEKOLAH</span>
+                        <h2 class="portal-title">Belajar Serius, Bertumbuh Ceria</h2>
+                        <p class="portal-subtitle">
+                            Dokumentasi kegiatan nyata siswa di perpustakaan, <em>outdoor learning</em>, outbound, dan
+                            perkemahan Pramuka. Klik foto untuk memperbesar.
+                        </p>
+                    </div>
+
+                    <div class="gallery-grid">
+                        <button type="button" class="gallery-card" data-gallery-src="images/perpustakaan-literasi.webp"
+                            data-gallery-caption="Literasi di Perpustakaan — Membaca, menulis, dan berdiskusi dalam suasana hangat bersama guru pendamping">
+                            <img src="images/perpustakaan-literasi.webp"
+                                alt="Literasi di Perpustakaan SDIT Menara Kuwait" loading="lazy">
+                            <div class="gallery-caption">
+                                <strong>Literasi di Perpustakaan</strong>
+                                <span>Membaca, menulis &amp; berdiskusi dalam suasana hangat</span>
+                            </div>
+                        </button>
+
+                        <button type="button" class="gallery-card" data-gallery-src="images/outing-sawah.webp"
+                            data-gallery-caption="Belajar dari Alam — Anak mengenal lingkungan dan proses kehidupan secara langsung di area persawahan">
+                            <img src="images/outing-sawah.webp"
+                                alt="Belajar dari Alam di persawahan SDIT Menara Kuwait" loading="lazy">
+                            <div class="gallery-caption">
+                                <strong>Belajar dari Alam</strong>
+                                <span>Mengenal lingkungan &amp; proses kehidupan secara langsung</span>
+                            </div>
+                        </button>
+
+                        <button type="button" class="gallery-card" data-gallery-src="images/outing-kerbau.webp"
+                            data-gallery-caption="Outbound Edukatif — Kegiatan luar kelas dengan rakit dan kerbau yang seru, aman, dan melatih keberanian">
+                            <img src="images/outing-kerbau.webp" alt="Outbound Edukatif SDIT Menara Kuwait"
+                                loading="lazy">
+                            <div class="gallery-caption">
+                                <strong>Outbound Edukatif</strong>
+                                <span>Seru, aman &amp; melatih keberanian anak</span>
+                            </div>
+                        </button>
+
+                        <button type="button" class="gallery-card" data-gallery-src="images/outing-keseimbangan.webp"
+                            data-gallery-caption="Kerja Sama &amp; Keseimbangan — Belajar fokus, berani mengambil tantangan, dan saling mendukung">
+                            <img src="images/outing-keseimbangan.webp"
+                                alt="Latihan keseimbangan dan kerja sama siswa SDIT Menara Kuwait" loading="lazy">
+                            <div class="gallery-caption">
+                                <strong>Kerja Sama &amp; Keseimbangan</strong>
+                                <span>Belajar fokus, berani &amp; saling mendukung</span>
+                            </div>
+                        </button>
+
+                        <button type="button" class="gallery-card" data-gallery-src="images/pramuka-perkemahan.webp"
+                            data-gallery-caption="Pramuka &amp; Kepemimpinan — Perkemahan Pramuka menumbuhkan disiplin, kemandirian, dan kebersamaan">
+                            <img src="images/pramuka-perkemahan.webp"
+                                alt="Perkemahan Pramuka SDIT Menara Kuwait" loading="lazy">
+                            <div class="gallery-caption">
+                                <strong>Pramuka &amp; Kepemimpinan</strong>
+                                <span>Menumbuhkan disiplin, kemandirian &amp; kebersamaan</span>
+                            </div>
+                        </button>
+
+                        <button type="button" class="gallery-card" data-gallery-src="images/pramuka-bersama-tni.webp"
+                            data-gallery-caption="Karakter &amp; Keteladanan — Pembinaan kedisiplinan, percaya diri, dan tanggung jawab siswa bersama TNI">
+                            <img src="images/pramuka-bersama-tni.webp"
+                                alt="Kegiatan Pramuka bersama TNI di SDIT Menara Kuwait" loading="lazy">
+                            <div class="gallery-caption">
+                                <strong>Karakter &amp; Keteladanan</strong>
+                                <span>Belajar percaya diri, hormat &amp; tanggung jawab</span>
+                            </div>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- 4. SPMB 2027/2028, ALUR PENDAFTARAN, FORM LENGKAP & FAQ -->
                 <section class="portal-card" id="spmb">
                     <div class="portal-card-header">
-                        <span class="portal-eyebrow">PENERIMAAN MURID BARU (SPMB)</span>
-                        <h2 class="portal-title">Alur &amp; Pra-Pendaftaran SPMB 2027/2028</h2>
+                        <span class="portal-eyebrow">SPMB TAHUN PELAJARAN 2027/2028</span>
+                        <h2 class="portal-title">Pra-Pendaftaran &amp; Konsultasi Keluarga Bekasi</h2>
                         <p class="portal-subtitle">
-                            Ayah dan Bunda dapat menyampaikan pra-pendaftaran minat, berkonsultasi mengenai program &amp;
-                            biaya, atau menjadwalkan <strong>Kunjungan Sekolah (School Tour)</strong> secara langsung.
+                            Silakan berkonsultasi, bertanya mengenai program &amp; biaya, atau menjadwalkan kunjungan
+                            langsung tanpa formulir yang rumit.
                         </p>
                     </div>
 
@@ -826,80 +1035,93 @@
                     <div class="steps-timeline">
                         <div class="step-card">
                             <span class="step-num">Tahap 1</span>
-                            <h4>Pra-Pendaftaran &amp; Konsultasi</h4>
-                            <p>Penyampaian minat dan data awal calon murid melalui formulir website atau layanan
-                                WhatsApp resmi SPMB.</p>
+                            <h4>Konsultasi &amp; Pra-Pendaftaran</h4>
+                            <p>Sampaikan minat, data awal calon murid, serta pertanyaan Ayah dan Bunda melalui website
+                                atau WhatsApp resmi.</p>
                         </div>
                         <div class="step-card">
                             <span class="step-num">Tahap 2</span>
-                            <h4>Formulir &amp; Berkas Dokumen</h4>
-                            <p>Pengisian formulir pendaftaran resmi beserta kelengkapan dokumen (Akta Kelahiran, Kartu
-                                Keluarga, pas foto).</p>
+                            <h4>Pengisian Data &amp; Berkas</h4>
+                            <p>Tim SPMB memberikan formulir resmi dan panduan kelengkapan berkas (Kartu Keluarga, Akta
+                                Kelahiran, pas foto).</p>
                         </div>
                         <div class="step-card">
                             <span class="step-num">Tahap 3</span>
-                            <h4>Observasi &amp; Silaturahmi</h4>
-                            <p>Pertemuan pengenalan dan observasi kesiapan belajar anak bersama orang tua dalam suasana
-                                ramah anak.</p>
+                            <h4>Observasi &amp; Pertemuan</h4>
+                            <p>Calon murid dan orang tua mengikuti tahapan pengenalan &amp; konsultasi kesiapan belajar
+                                sesuai jadwal sekolah.</p>
                         </div>
                         <div class="step-card">
                             <span class="step-num">Tahap 4</span>
-                            <h4>Pengumuman &amp; Daftar Ulang</h4>
-                            <p>Penyampaian hasil seleksi SPMB, penyelesaian administrasi daftar ulang, dan persiapan
-                                masa pengenalan sekolah.</p>
+                            <h4>Informasi Hasil &amp; Daftar Ulang</h4>
+                            <p>Hasil dan langkah administrasi berikutnya disampaikan resmi melalui kanal sekolah.</p>
                         </div>
                     </div>
 
-                    <!-- Formulir Interaktif Pra-Pendaftaran & Kunjungan Sekolah (Direct to WhatsApp) -->
+                    <!-- Formulir Pra-Pendaftaran Lengkap -> WhatsApp 0821-2221-1260 -->
                     <div class="spmb-form-box" id="spmb-form-card">
                         <div class="spmb-form-header">
-                            <h3>📝 Formulir Cepat Pra-Pendaftaran &amp; Jadwal Kunjungan (Via WhatsApp)</h3>
-                            <p>Isi data singkat di bawah ini, lalu klik tombol kirim untuk terhubung langsung ke
-                                WhatsApp Panitia SPMB SDIT Menara Kuwait (<strong>0821-2221-1260</strong>).</p>
+                            <h3>📝 Form Pra-Pendaftaran Minat &amp; Jadwal Kunjungan (Langsung ke WhatsApp)</h3>
+                            <p>Data tidak disimpan di server. Setelah dikirim, informasi langsung dirangkai menjadi
+                                pesan WhatsApp terstruktur kepada Panitia SPMB (<strong>0821-2221-1260</strong>).</p>
                         </div>
 
                         <form id="spmbWaForm" class="spmb-form">
                             <div class="form-grid">
                                 <div class="form-group">
-                                    <label for="parentName">Nama Ayah / Bunda</label>
-                                    <input type="text" id="parentName" placeholder="Contoh: Bapak Ahmad / Ibu Siti"
+                                    <label for="parentName">Nama Orang Tua / Wali *</label>
+                                    <input type="text" id="parentName" placeholder="Nama lengkap Ayah/Bunda" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="parentWa">Nomor WhatsApp Orang Tua *</label>
+                                    <input type="tel" id="parentWa" inputmode="tel" placeholder="08xxxxxxxxxx" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="childName">Nama Calon Murid *</label>
+                                    <input type="text" id="childName" placeholder="Nama lengkap anak" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="targetClass">Kelas Tujuan *</label>
+                                    <select id="targetClass" required>
+                                        <option value="Kelas 1 (TA 2027/2028)">Kelas 1 (Murid Baru 2027/2028)</option>
+                                        <option value="Pindahan Kelas 2">Pindahan Kelas 2</option>
+                                        <option value="Pindahan Kelas 3">Pindahan Kelas 3</option>
+                                        <option value="Pindahan Kelas 4">Pindahan Kelas 4</option>
+                                        <option value="Pindahan Kelas 5">Pindahan Kelas 5</option>
+                                        <option value="Pindahan Kelas 6">Pindahan Kelas 6</option>
+                                        <option value="Jadwal Kunjungan Sekolah (School Tour)">Jadwal Kunjungan Sekolah
+                                            (School Tour)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="domicile">Domisili (Kecamatan / Kota) *</label>
+                                    <input type="text" id="domicile" placeholder="Contoh: Tambun Selatan, Kab. Bekasi"
                                         required>
                                 </div>
                                 <div class="form-group">
-                                    <label for="childName">Nama Calon Murid</label>
-                                    <input type="text" id="childName" placeholder="Contoh: Muhammad Fatih" required>
-                                </div>
-                                <div class="form-group">
-                                    <label for="originSchool">Asal TK / RA &amp; Domisili</label>
-                                    <input type="text" id="originSchool"
-                                        placeholder="Contoh: TK Islam Tambun / Setiamekar">
-                                </div>
-                                <div class="form-group">
-                                    <label for="serviceType">Keperluan Layanan SPMB</label>
-                                    <select id="serviceType">
-                                        <option value="Pra-Pendaftaran SPMB 2027/2028">Pra-Pendaftaran SPMB 2027/2028
-                                        </option>
-                                        <option value="Informasi Rincian Biaya & Kuota SPMB">Informasi Rincian Biaya
-                                            &amp; Kuota SPMB</option>
-                                        <option value="Jadwalkan Kunjungan Sekolah (School Tour)">Jadwalkan Kunjungan
-                                            Sekolah (School Tour)</option>
-                                        <option value="Konsultasi Program & Kurikulum">Konsultasi Program &amp;
-                                            Kurikulum</option>
-                                    </select>
+                                    <label for="originSchool">Asal TK / RA / Sekolah (Opsional)</label>
+                                    <input type="text" id="originSchool" placeholder="Contoh: TK Islam Setiamekar">
                                 </div>
                             </div>
+
                             <div class="form-group">
-                                <label for="extraNote">Pertanyaan / Catatan Tambahan (Opsional)</label>
+                                <label for="extraNote">Pertanyaan atau Catatan (Opsional)</label>
                                 <input type="text" id="extraNote"
-                                    placeholder="Contoh: Ingin bertanya jadwal kunjungan hari Sabtu/hari kerja...">
+                                    placeholder="Hal yang ingin ditanyakan atau rencana hari kunjungan sekolah...">
                             </div>
+
+                            <label class="form-consent">
+                                <input type="checkbox" id="spmbConsent" required checked>
+                                <span>Saya setuju mengirimkan data ini melalui WhatsApp untuk keperluan konsultasi SPMB
+                                    SDIT Menara Kuwait.</span>
+                            </label>
 
                             <button type="submit" class="spmb-submit-btn">
                                 <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                     <path
                                         d="M12.03 2a9.97 9.97 0 0 0-8.57 15.08L2 22l5.06-1.43A9.97 9.97 0 1 0 12.03 2Zm5.82 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.36-5.15-4.56-.15-.2-1.23-1.64-1.23-3.13s.78-2.22 1.06-2.52c.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.17 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.07.99.3.15.5.22.58.35.08.13.08.73-.17 1.43Z" />
                                 </svg>
-                                <span>Kirim Pra-Pendaftaran via WhatsApp Resmi</span>
+                                <span>Kirim Pra-Pendaftaran ke WhatsApp Panitia</span>
                             </button>
                         </form>
                     </div>
@@ -909,38 +1131,40 @@
                         <h3 class="subsection-title">Pertanyaan yang Sering Diajukan (FAQ SPMB)</h3>
                         <div class="faq-list">
                             <details class="faq-item" open>
-                                <summary>Dimana lokasi tepatnya SDIT Menara Kuwait?</summary>
-                                <p>SDIT Menara Kuwait berlokasi di <strong>Komplek Pusdiklat Dewan Da&rsquo;wah, Jl.
-                                        Kampung Bulu, Desa Setiamekar RT 03/RW 03, Kecamatan Tambun Selatan, Kabupaten
-                                        Bekasi, Jawa Barat 17510</strong> (akses mudah bagi keluarga di Kabupaten dan
-                                    Kota Bekasi).</p>
+                                <summary>Apakah SPMB 2027/2028 sudah dibuka?</summary>
+                                <p>Pra-pendaftaran minat dan konsultasi dapat dilakukan melalui website maupun WhatsApp
+                                    resmi (<strong>0821-2221-1260</strong>). Jadwal pendaftaran resmi, gelombang, dan
+                                    rincian biaya disampaikan langsung oleh tim SPMB.</p>
                             </details>
                             <details class="faq-item">
-                                <summary>Apa kurikulum dan sistem hari belajar yang digunakan?</summary>
-                                <p>Sekolah menerapkan <strong>Kurikulum Merdeka</strong> yang diintegrasikan dengan
-                                    kurikulum khas keislaman (Al-Qur&rsquo;an, tahfizh, ibadah, dan adab) dengan jadwal
-                                    <strong>5 hari sekolah dalam seminggu (Senin&ndash;Jumat)</strong>.</p>
+                                <summary>Apakah orang tua boleh berkunjung sebelum mendaftar?</summary>
+                                <p>Boleh sekali. Silakan buat janji kunjungan sekolah (<em>School Tour</em>) melalui
+                                    WhatsApp agar tim sekolah dapat menyiapkan waktu pendampingan melihat ruang kelas,
+                                    perpustakaan, dan lingkungan belajar.</p>
                             </details>
                             <details class="faq-item">
-                                <summary>Bagaimana cara mendapatkan rincian biaya SPMB 2027/2028 dan jadwal
-                                    kunjungan?</summary>
-                                <p>Ayah dan Bunda dapat langsung menekan tombol <strong>WhatsApp SPMB
-                                        (0821-2221-1260)</strong> atau mengisi formulir cepat di atas untuk memperoleh
-                                    brosur rincian biaya terbaru sekaligus menjadwalkan kunjungan langsung melihat
-                                    fasilitas kelas, perpustakaan, dan lingkungan sekolah.</p>
+                                <summary>Apakah SDIT Menara Kuwait menerima siswa pindahan?</summary>
+                                <p>Ketersediaan siswa pindahan mengikuti kuota kelas yang ada dan hasil penelaahan
+                                    administrasi. Silakan hubungi tim SPMB untuk pengecekan kuota kelas.</p>
+                            </details>
+                            <details class="faq-item">
+                                <summary>Wilayah mana saja yang dapat mendaftar?</summary>
+                                <p>Sekolah terbuka bagi keluarga dari <strong>Kabupaten Bekasi</strong>, <strong>Kota
+                                        Bekasi</strong>, dan wilayah sekitarnya dengan mempertimbangkan kesiapan
+                                    perjalanan harian anak.</p>
                             </details>
                         </div>
                     </div>
                 </section>
 
-                <!-- 4. KONTAK & PETA LOKASI INTERAKTIF -->
+                <!-- 5. KONTAK & PETA LOKASI -->
                 <section class="portal-card" id="kontak">
                     <div class="portal-card-header">
-                        <span class="portal-eyebrow">KONTAK &amp; LOKASI KAMPUS</span>
-                        <h2 class="portal-title">Kunjungi SDIT Menara Kuwait Tambun Selatan</h2>
+                        <span class="portal-eyebrow">KONTAK &amp; LOKASI SEKOLAH</span>
+                        <h2 class="portal-title">Mudah Dijangkau dari Tambun dan Bekasi Sekitarnya</h2>
                         <p class="portal-subtitle">
-                            Komplek Pusdiklat Dewan Da&rsquo;wah, Jl. Kp. Bulu, Desa Setiamekar, Kec. Tambun Selatan,
-                            Kab. Bekasi, Jawa Barat 17510.
+                            Komplek Pusdiklat Dewan Da&rsquo;wah, Jl. Kp. Bulu, Desa Setiamekar RT 03/RW 03, Kec.
+                            Tambun Selatan, Kab. Bekasi, Jawa Barat 17510.
                         </p>
                     </div>
 
@@ -957,7 +1181,7 @@
                             <span class="contact-mini-icon">☎️</span>
                             <div>
                                 <strong>Telepon Sekolah</strong>
-                                <span>(021) 88344757</span>
+                                <span>(021) 8834 4757</span>
                             </div>
                         </a>
                         <a href="mailto:sditmenarakuwait@yahoo.com" class="contact-mini-card">
@@ -977,57 +1201,70 @@
                         </a>
                     </div>
 
-                    <!-- Embedded Google Maps -->
                     <div class="map-embed-wrap">
-                        <iframe
-                            title="Peta Lokasi SDIT Menara Kuwait Tambun Selatan"
-                            src="https://www.google.com/maps?q=SDIT+Menara+Kuwait+Setiamekar+Tambun+Selatan+Bekasi&output=embed"
+                        <iframe title="Peta Lokasi SDIT Menara Kuwait Tambun Selatan"
+                            src="https://www.google.com/maps?q=SDIT%20Menara%20Kuwait%20Tambun%20Selatan%20Bekasi&output=embed"
                             loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
                     </div>
                 </section>
             </div>
 
             <footer class="hub-footer">
-                <p><strong>SDIT Menara Kuwait</strong> &bull; Yayasan Dewan Da&rsquo;wah Islamiyah Indonesia</p>
-                <p class="footer-sub">Komplek Pusdiklat Dewan Da&rsquo;wah, Setiamekar, Tambun Selatan, Kab. Bekasi
-                    17510 &bull; NPSN 20271343</p>
+                <div class="footer-brand-lockup">
+                    <span class="footer-logo-wrap">
+                        <img src="images/logo.png" alt="Logo SDIT Menara Kuwait" class="footer-logo">
+                    </span>
+                    <div>
+                        <p class="footer-title">SDIT Menara Kuwait &bull; Terdepan Dalam Teladan</p>
+                        <p class="footer-sub">Yayasan Dewan Da&rsquo;wah Islamiyah Indonesia &bull; Komplek Pusdiklat
+                            Dewan Da&rsquo;wah, Setiamekar, Tambun Selatan, Kab. Bekasi 17510 &bull; NPSN 20271343</p>
+                    </div>
+                </div>
             </footer>
         </div>
     </main>
 
-    <!-- Floating Quick WhatsApp Button -->
-    <a href="https://wa.me/6282122211260?text=Assalamu%27alaikum%20Admin%20SPMB%20SDIT%20Menara%20Kuwait%2C%20saya%20ingin%20bertanya%20mengenai%20SPMB%202027%2F2028."
-        target="_blank" rel="noopener noreferrer" class="floating-wa-btn" aria-label="Chat WhatsApp SPMB SDIT Menara Kuwait"
-        title="Chat WhatsApp SPMB: 0821-2221-1260">
+    <!-- Back to Top & Floating WhatsApp Buttons -->
+    <button type="button" class="back-top-btn" id="backTopBtn" aria-label="Kembali ke atas" title="Kembali ke atas">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <a href="https://wa.me/6282122211260?text=Assalamu%27alaikum%20Admin%20SPMB%20SDIT%20Menara%20Kuwait%2C%20saya%20ingin%20konsultasi%20mengenai%20SPMB%202027%2F2028."
+        target="_blank" rel="noopener noreferrer" class="floating-wa-btn"
+        aria-label="Chat WhatsApp SPMB SDIT Menara Kuwait" title="Chat WhatsApp SPMB: 0821-2221-1260">
         <svg class="floating-wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path
                 d="M12.03 2a9.97 9.97 0 0 0-8.57 15.08L2 22l5.06-1.43A9.97 9.97 0 1 0 12.03 2Zm5.82 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.36-5.15-4.56-.15-.2-1.23-1.64-1.23-3.13s.78-2.22 1.06-2.52c.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.52.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.17 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.07.99.3.15.5.22.58.35.08.13.08.73-.17 1.43Z" />
         </svg>
-        <span class="floating-wa-text">Tanya SPMB</span>
+        <span class="floating-wa-text">Konsultasi SPMB</span>
     </a>
 
-    <!-- Fullscreen Poster SPMB Zoom Lightbox Modal -->
+    <!-- Fullscreen Lightbox Modal (Supports Poster & Photo Gallery!) -->
     <div class="lightbox-modal" id="brochureModal" aria-hidden="true" role="dialog"
-        aria-label="Pratinjau Poster Informasi SPMB SDIT Menara Kuwait">
+        aria-label="Pratinjau Gambar SDIT Menara Kuwait">
         <div class="lightbox-backdrop" id="closeBrochureBackdrop"></div>
         <div class="lightbox-content">
             <div class="lightbox-topbar">
-                <span class="lightbox-title">Poster Informasi &amp; Alur SPMB SDIT Menara Kuwait 2027/2028</span>
+                <span class="lightbox-title" id="lightboxCaption">Poster Resmi SDIT Menara Kuwait &mdash; SPMB
+                    2027/2028</span>
                 <div class="lightbox-actions">
                     <a href="https://sditmenarakuwait.sch.id/spmb.html" target="_blank" rel="noopener noreferrer"
-                        class="lightbox-open-btn">Buka Portal SPMB &nearr;</a>
+                        class="lightbox-open-btn" id="lightboxOfficialLink">Buka Portal Resmi &nearr;</a>
                     <button type="button" class="lightbox-close-btn" id="closeBrochureModalBtn"
                         aria-label="Tutup pratinjau">&times;</button>
                 </div>
             </div>
             <div class="lightbox-body">
-                <img src="images/poster-spmb-mk.svg"
-                    alt="Poster Lengkap Informasi SPMB SDIT Menara Kuwait Tambun Selatan Bekasi" class="lightbox-img">
+                <img src="images/poster-sekolah.webp"
+                    alt="Pratinjau Gambar SDIT Menara Kuwait Tambun Selatan Bekasi" class="lightbox-img" id="lightboxImg">
             </div>
         </div>
     </div>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js?v=2"></script>
 </body>
 
 </html>

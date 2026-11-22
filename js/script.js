@@ -26,7 +26,52 @@ async function copyToClipboard(text) {
     document.body.removeChild(input);
 }
 
-// 1. Share page button
+// 1. Mobile Navigation Drawer Toggle
+const mobileToggle = document.getElementById('mobileNavToggle');
+const mobileDrawer = document.getElementById('mobileDrawer');
+
+if (mobileToggle && mobileDrawer) {
+    mobileToggle.addEventListener('click', () => {
+        const isOpen = mobileDrawer.classList.toggle('open');
+        mobileToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        mobileDrawer.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+    });
+
+    mobileDrawer.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+            mobileDrawer.classList.remove('open');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+            mobileDrawer.setAttribute('aria-hidden', 'true');
+        });
+    });
+}
+
+// 2. Hero Background Photo Carousel
+const heroSlides = document.querySelectorAll('.hero-slide');
+const heroDots = document.querySelectorAll('.hero-dot');
+let currentSlide = 0;
+
+function showHeroSlide(index) {
+    if (!heroSlides.length) return;
+    currentSlide = index % heroSlides.length;
+    heroSlides.forEach((slide, i) => slide.classList.toggle('active', i === currentSlide));
+    heroDots.forEach((dot, i) => dot.classList.toggle('active', i === currentSlide));
+}
+
+if (heroSlides.length > 1) {
+    heroDots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+            const idx = Number(dot.getAttribute('data-slide-index') || 0);
+            showHeroSlide(idx);
+        });
+    });
+
+    setInterval(() => {
+        showHeroSlide(currentSlide + 1);
+    }, 5500);
+}
+
+// 3. Share page button
 const shareBtn = document.getElementById('sharePageBtn');
 const shareLabel = document.getElementById('sharePageLabel');
 let shareTimer = null;
@@ -46,7 +91,7 @@ if (shareBtn && shareLabel) {
     });
 }
 
-// 2. Copy individual link/email/phone buttons
+// 4. Copy individual link/email/phone buttons
 document.querySelectorAll('.copy-btn').forEach((btn) => {
     btn.innerHTML = DOTS_ICON;
     let timer = null;
@@ -73,7 +118,7 @@ document.querySelectorAll('.copy-btn').forEach((btn) => {
     });
 });
 
-// 3. View Mode Filter (All / Link Hub Only / Portal Only)
+// 5. View Mode Filter (All / Link Hub Only / Portal Only)
 const viewModeBtns = document.querySelectorAll('.view-mode-btn');
 const hubSection = document.querySelector('[data-section-group="hub"]');
 const portalSection = document.querySelector('[data-section-group="portal"]');
@@ -97,7 +142,7 @@ viewModeBtns.forEach((btn) => {
     });
 });
 
-// 4. 12 Ekstrakurikuler Category Filter
+// 6. 12 Ekstrakurikuler Category Filter
 const ekskulFilterBtns = document.querySelectorAll('.ekskul-filter-btn');
 const ekskulChips = document.querySelectorAll('.ekskul-chip');
 
@@ -118,45 +163,53 @@ ekskulFilterBtns.forEach((btn) => {
     });
 });
 
-// 5. Interactive SPMB Pra-Pendaftaran & School Tour Form -> WhatsApp 0821-2221-1260
+// 7. Interactive SPMB Pra-Pendaftaran Form -> WhatsApp 0821-2221-1260
 const spmbForm = document.getElementById('spmbWaForm');
 if (spmbForm) {
     spmbForm.addEventListener('submit', (e) => {
         e.preventDefault();
 
         const parentName = (document.getElementById('parentName')?.value || '').trim();
+        const parentWa = (document.getElementById('parentWa')?.value || '').trim();
         const childName = (document.getElementById('childName')?.value || '').trim();
+        const targetClass = (document.getElementById('targetClass')?.value || 'Kelas 1').trim();
+        const domicile = (document.getElementById('domicile')?.value || '-').trim();
         const originSchool = (document.getElementById('originSchool')?.value || '-').trim();
-        const serviceType = (document.getElementById('serviceType')?.value || 'Pra-Pendaftaran SPMB 2027/2028').trim();
         const extraNote = (document.getElementById('extraNote')?.value || '-').trim();
 
         const messageLines = [
             "Assalamu'alaikum Warahmatullahi Wabarakatuh,",
-            "Admin SPMB *SDIT Menara Kuwait Tambun Selatan*,",
+            "Tim SPMB *SDIT Menara Kuwait Tambun Selatan*,",
             "",
-            `Saya ingin mengajukan *${serviceType}* dengan data berikut:`,
-            `• *Nama Orang Tua:* ${parentName}`,
+            "Saya ingin melakukan konsultasi / pra-pendaftaran SPMB 2027/2028:",
+            `• *Nama Orang Tua/Wali:* ${parentName}`,
+            `• *No. WhatsApp:* ${parentWa}`,
             `• *Nama Calon Murid:* ${childName}`,
-            `• *Asal TK/RA & Domisili:* ${originSchool}`,
-            `• *Catatan/Pertanyaan:* ${extraNote || '-'}`,
+            `• *Tujuan Layanan / Kelas:* ${targetClass}`,
+            `• *Domisili:* ${domicile}`,
+            `• *Asal TK/Sekolah:* ${originSchool || '-'}`,
+            `• *Pertanyaan / Catatan:* ${extraNote || '-'}`,
             "",
-            "Mohon informasi lebih lanjut. Terima kasih, Wassalamu'alaikum."
+            "Terima kasih atas bantuannya. Wassalamu'alaikum."
         ];
 
         const encodedText = encodeURIComponent(messageLines.join('\n'));
-        const waUrl = `https://wa.me/6282122211260?text=${encodedText}`;
-        window.open(waUrl, '_blank', 'noopener,noreferrer');
+        window.open(`https://wa.me/6282122211260?text=${encodedText}`, '_blank', 'noopener,noreferrer');
     });
 }
 
-// 6. Poster SPMB Lightbox Modal
+// 8. Unified Lightbox Modal (Poster & Activity Photo Gallery)
 const brochureModal = document.getElementById('brochureModal');
 const openBrochureBtn = document.getElementById('openBrochureModalBtn');
 const closeBrochureBtn = document.getElementById('closeBrochureModalBtn');
 const closeBrochureBackdrop = document.getElementById('closeBrochureBackdrop');
+const lightboxImg = document.getElementById('lightboxImg');
+const lightboxCaption = document.getElementById('lightboxCaption');
 
-function openBrochureModal() {
-    if (!brochureModal) return;
+function openLightbox(src, caption) {
+    if (!brochureModal || !lightboxImg || !lightboxCaption) return;
+    lightboxImg.src = src;
+    lightboxCaption.textContent = caption;
     brochureModal.classList.add('open');
     brochureModal.setAttribute('aria-hidden', 'false');
 }
@@ -167,7 +220,20 @@ function closeBrochureModal() {
     brochureModal.setAttribute('aria-hidden', 'true');
 }
 
-if (openBrochureBtn) openBrochureBtn.addEventListener('click', openBrochureModal);
+if (openBrochureBtn) {
+    openBrochureBtn.addEventListener('click', () => {
+        openLightbox('images/poster-sekolah.webp', 'Poster Resmi SDIT Menara Kuwait — SPMB 2027/2028');
+    });
+}
+
+document.querySelectorAll('.gallery-card').forEach((card) => {
+    card.addEventListener('click', () => {
+        const src = card.getAttribute('data-gallery-src');
+        const caption = card.getAttribute('data-gallery-caption') || 'Dokumentasi Kegiatan SDIT Menara Kuwait';
+        if (src) openLightbox(src, caption);
+    });
+});
+
 if (closeBrochureBtn) closeBrochureBtn.addEventListener('click', closeBrochureModal);
 if (closeBrochureBackdrop) closeBrochureBackdrop.addEventListener('click', closeBrochureModal);
 
@@ -176,3 +242,17 @@ document.addEventListener('keydown', (e) => {
         closeBrochureModal();
     }
 });
+
+// 9. Back to Top & Active Scroll Nav Highlight
+const backTopBtn = document.getElementById('backTopBtn');
+window.addEventListener('scroll', () => {
+    if (backTopBtn) {
+        backTopBtn.classList.toggle('visible', window.scrollY > 420);
+    }
+}, { passive: true });
+
+if (backTopBtn) {
+    backTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+}
