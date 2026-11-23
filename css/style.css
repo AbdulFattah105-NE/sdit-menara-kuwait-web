@@ -1949,6 +1949,20 @@ html, body {
     color: #fde68a;
 }
 
+.dev-watermark {
+    margin-top: 1.15rem;
+    text-align: center;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    color: rgba(209, 250, 229, 0.72);
+}
+
+.dev-watermark span {
+    font-weight: 700;
+    color: #fde68a;
+}
+
 /* Floating Action Buttons */
 .back-top-btn {
     position: fixed;
