@@ -245,11 +245,40 @@ document.addEventListener('keydown', (e) => {
 
 // 9. Back to Top & Active Scroll Nav Highlight
 const backTopBtn = document.getElementById('backTopBtn');
-window.addEventListener('scroll', () => {
+const stickyNavEl = document.querySelector('.sticky-nav');
+const desktopNavLinks = Array.from(document.querySelectorAll('.nav-links .nav-link[href^="#"]'));
+const trackedSections = desktopNavLinks
+    .map((link) => {
+        const id = link.getAttribute('href').slice(1);
+        const sec = document.getElementById(id);
+        return sec ? { id, sec, link } : null;
+    })
+    .filter(Boolean);
+
+function syncNavbarOnScroll() {
+    const y = window.scrollY;
     if (backTopBtn) {
-        backTopBtn.classList.toggle('visible', window.scrollY > 420);
+        backTopBtn.classList.toggle('visible', y > 420);
     }
-}, { passive: true });
+    if (stickyNavEl) {
+        stickyNavEl.classList.toggle('scrolled', y > 24);
+    }
+    if (trackedSections.length) {
+        let activeId = trackedSections[0].id;
+        const triggerLine = y + 140;
+        for (const item of trackedSections) {
+            if (!item.sec.classList.contains('section-hidden') && item.sec.offsetTop <= triggerLine) {
+                activeId = item.id;
+            }
+        }
+        for (const item of trackedSections) {
+            item.link.classList.toggle('active', item.id === activeId);
+        }
+    }
+}
+
+window.addEventListener('scroll', syncNavbarOnScroll, { passive: true });
+syncNavbarOnScroll();
 
 if (backTopBtn) {
     backTopBtn.addEventListener('click', () => {
